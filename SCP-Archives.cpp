@@ -439,8 +439,9 @@ int main()
 
                     cout << "Adendo: Abaixo está a nota que foi adquirida junto com SCP-013.\n\n";
 
-                    cout << "{{ D  E  S  A  T  U  A  L  I  Z  A  D  O }}\n";
-                    cout << "Mais informações apenas para funcionários autorizados da \n'SCP Foundation'\n\n";
+                    cout << "-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-\n";
+                    cout << " Eu a vejo em todos os lugares. \nAquela triste senhora azul.\n\n Eu me sinto como eu costumava deve conheço-a mas \nnão me lembro. Eu a amo, mas não sei por quê. \nEla é tão linda, doce e clara, mas eu não sei mais nada.\n\n seu sabor favorito\n\n para onde você foi\n\n sinto sua falta\n\n";
+                    cout << "-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-\n";
                 }
             }
         }
