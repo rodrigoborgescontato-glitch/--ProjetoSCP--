@@ -513,9 +513,17 @@ int main()
 
                     cout << " Descrição: SCP-018 tem a aparência de uma Super Bola fabricada pela \nempresa Wham-O em 1969. Tem seis (6) centímetros de \ndiâmetro e é de cor vermelha. Descoberto quando \na empresa ██████████ foi contratada para limpar \num armazém que continha mercadorias Wham-O, \nobservou-se que SCP-018 era capaz de saltar com altura extrema. \nA princípio considerado um brinquedo \ninfantil agradável, o SCP-018 era capaz de saltar \ncom mais de duzentos por cento (200%) de eficiência \n(ou seja, se caísse um (1) metro, saltaria dois (2), d\nepois quatro (4), depois oito (8), depois dezesseis \n(16)). A bola logo se tornou um projétil \nperigoso, atingindo velocidades estimadas em mais \nde 100 km/h e danificando propriedades e \nferindo cinco (5) na cidade de █████████████. \nEle parou depois de vários dias no lago próximo de \n████████ e foi recuperado pelo pessoal do SCP. Devido à \nvelocidade do objeto e à surpresa total de suas vítimas, \nnenhuma história de encobrimento foi necessária ou iniciada.\n\n";
 
-                    cout << "-=[{[ ;ATENÇÃO; ]}]\n\n";
+                    cout << "Documento no 018-04: Mensagem para O5-█\n\n";
 
-                    cout << "Este projeto está interminado, então, por sua vez, espere até que \nele algum dia se deus quiser, seja terminado com sucesso, \nsem que o criador perca a sanidade menatl\n\n";
+                    cout << " █████████, espero que esteja tudo bem. O motivo pelo qual escrevo \npara você é porque acredito ter encontrado um \nmétodo mais eficaz para recuperar objetos SCP novos \nou que escaparam. Sim, percebo que não tivemos \nnenhum progresso na engenharia reversa que \npermita que essa coisa desafie as leis da \ntermodinâmica, mas criamos um método muito eficaz \npara integrar um desses novos trajes de armadura \nSCP-A5 com isso. Só me escute, nós o implantamos na \nparte inferior de uma bota, montamos um pequeno \ndispositivo mecânico e, pronto, o traje agora é capaz \nde pular bem por cima de um prédio. Além disso, \nse o usuário coloca o pé contra algo que ele quer morto, \nbem, digamos que isso dá um chute e tanto. \nTudo o que preciso é de permissão para modificar um dos \ntrajes SCP-A5 pré-existentes, e você poderá capturar ████████████, \nalém de quaisquer outros objetos \nSCP que escaparam. Acredite em mim, \nquando foi que eu te decepcionei no passado?\n\n -Dr. █████████\n\n";
+
+                    cout << "Documento no 018-06: Carta ao Dr. █████████\n\n";
+
+                    cout << "Doutor. █████████,\n\n Após a designação, o Agente ██████ recebeu sua \narmadura SCP-A5 modificada para recuperar \nSCP-███, e os resultados são mistos. O agente \n██████ conseguiu colocar a coleira ██████████ em SCP-███, \npersegui-la pela Amazônia e contê-la por desmembramento. \nNo entanto, devido a um mau funcionamento \ndo seu 'pequeno dispositivo mecânico', \nele foi lançado quase um quilômetro no ar e \nsofreu duas pernas quebradas, sete costelas quebradas, \num braço perdido e uma fratura no crânio ao \natingir a água do Lago ███████████ no caminho \nde volta para baixo. Você consertará isso \nantes que eu autorize sua armadura para uso comum.\n\n";
+
+                    cout << "Documento no 018-11: Mensagem para O5-█\n\n";
+
+                    cout << "█████████, não se preocupe, está consertado. Mas tenho mais algumas ideias. \nSe me for concedido o uso de um pouco de água de \nSCP-006, SCP-███, e possivelmente SCP-███, \nposso entregar a você um conjunto de armadura \nSCP-A5 e um agente que pode capturar qualquer, \nse não todos, SCPs desonestos ou não alcançados. \nTudo o que espero é a sua aprovação.\n\n";
                 }
             }
         }
